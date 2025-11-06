@@ -76,19 +76,19 @@ export const Contact = () => {
     {
       icon: Mail,
       title: 'Email',
-      content: 'hello@hcc.ai',
-      link: 'mailto:hello@hcc.ai'
+      content: 'saiviveksai716@gmail.com',
+      link: 'mailto:saiviveksai716@gmail.com'
     },
     {
       icon: Phone,
       title: 'Phone',
-      content: '+1 (555) 123-4567',
-      link: 'tel:+15551234567'
+      content: '+91 9493316575',
+      link: 'tel:+919493316575'
     },
     {
       icon: MapPin,
       title: 'Office',
-      content: 'San Francisco, CA 94102',
+      content: 'Khammam, Telangana, India',
       link: '#'
     }
   ];
@@ -279,15 +279,17 @@ export const Contact = () => {
                   )}
                 </div>
 
-                <Button type="submit" size="lg" className="w-full">
-                  {submitted ? (
-                    'Message Sent!'
-                  ) : (
-                    <>
-                      Send Message
-                      <Send className="ml-2 w-5 h-5" />
-                    </>
-                  )}
+                <Button size="lg" className="w-full">
+                  <button type="submit">
+                    {submitted ? (
+                      'Message Sent!'
+                    ) : (
+                      <>
+                        Send Message
+                        <Send className="ml-2 w-5 h-5" />
+                      </>
+                    )}
+                  </button>
                 </Button>
               </form>
             </Card>
@@ -302,7 +304,7 @@ export const Contact = () => {
           >
             <div className="rounded-xl overflow-hidden h-full min-h-[500px]">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0149788126904!2d-122.41941492346804!3d37.77492971112053!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6c8f4459%3A0xb10ed6d9b5050fa5!2sSan%20Francisco%2C%20CA%2094102!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15284.5772067615!2d79.1169279!3d17.8495913!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3350fe578c961f%3A0x6e5cf72d23b712f!2sTelangana!5e0!3m2!1sen!2sin!4v1730980840000!5m2!1sen!2sin"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
